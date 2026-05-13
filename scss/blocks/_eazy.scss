@@ -1,0 +1,241 @@
+ .eazy {
+     margin-top: 147px;
+     padding-bottom: 82px;
+     position: relative;
+
+     &::after {
+         position: absolute;
+         content: '';
+         display: inline-block;
+         top: 307px;
+         right: 0;
+         width: 735px;
+         height: 151px;
+         background-image: url("../../icons/easy__tb-arrow.svg");
+         background-repeat: no-repeat;
+         background-size: cover;
+     }
+
+     &__container {
+         position: relative;
+
+         &::before {
+             position: absolute;
+             content: '';
+             display: inline-block;
+             top: 8px;
+             right: -60;
+             width: 100px;
+             height: 445px;
+             background-image: url("../../icons/easy__mask.svg");
+             background-size: cover;
+             background-repeat: no-repeat;
+         }
+
+         @include df-row-center-center;
+         gap: 220px;
+         ;
+     }
+
+     &__lesft-boxs {
+
+         @include df-column-center-center;
+         gap: 24px;
+     }
+
+     &__title {
+         width: 445px;
+         font-family: 'Space Mono';
+         font-weight: 700;
+         font-size: 48px;
+         color: #495567;
+         line-height: 48px;
+         letter-spacing: -2.14px;
+         text-align: start;
+
+
+     }
+
+     &__texst {
+         width: 445px;
+         font-family: 'Lexend Deca';
+         font-weight: 400;
+         font-size: 15px;
+         color: #939CAA;
+         line-height: 25px;
+         letter-spacing: 0px;
+
+     }
+
+     &__button {
+         @include template__button;
+     }
+
+     &__img {
+         width: 445px;
+         height: 445px;
+         border-radius: 50%;
+     }
+ }
+
+ @media(max-width:1024px) {
+     .eazy {
+         margin-top: 120px;
+         padding-bottom: 80px;
+         position: relative;
+
+         &::after {
+             position: absolute;
+             content: '';
+             display: inline-block;
+             top: 307px;
+             right: 0;
+             width: 735px;
+             height: 151px;
+             background-image: url("../../icons/easy__tb-arrow.svg");
+             background-repeat: no-repeat;
+             background-size: cover;
+         }
+
+         &__container {
+             position: relative;
+
+             &::before {
+                 position: absolute;
+                 content: '';
+                 display: inline-block;
+                 top: 8px;
+                 right: 0;
+                 width: 100px;
+                 height: 445px;
+                 background-image: url("../../icons/easy__mask.svg");
+                 background-size: cover;
+                 background-repeat: no-repeat;
+             }
+
+             padding-right: 40px;
+             padding-left: 40px;
+             @include df-column-reverse-center-center;
+             gap: 56px;
+         }
+
+         &__lesft-boxs {
+             @include df-column-center-center;
+             gap: 32px;
+         }
+
+         &__title {
+             width: 457px;
+             font-family: 'Space Mono';
+             font-weight: 700;
+             font-size: 48px;
+             color: #495567;
+             line-height: 48px;
+             letter-spacing: -2.14px;
+             text-align: center;
+
+         }
+
+         &__texst {
+             width: 573px;
+             font-family: 'Lexend Deca';
+             font-weight: 400;
+             font-size: 15px;
+             color: #939CAA;
+             line-height: 25px;
+             letter-spacing: 0px;
+             text-align: center;
+         }
+
+         &__button {
+             @include template__button;
+         }
+
+         &__img {
+             width: 445px;
+             height: 445px;
+             border-radius: 50%;
+         }
+     }
+ }
+
+ @media(max-width:767px) {
+     .eazy {
+         margin-top: 120px;
+         padding-bottom: 80px;
+         position: relative;
+
+         &::after {
+             position: absolute;
+             content: '';
+             display: inline-block;
+             top: 173px;
+             right: 0;
+             width: 349px;
+             height: 151px;
+             background-image: url("../../icons/easy-mb-icons.svg");
+             background-repeat: no-repeat;
+             background-size: cover;
+         }
+
+         &__container {
+             position: relative;
+
+             &::before {
+                 position: absolute;
+                 content: '';
+                 display: none;
+                 top: 8px;
+                 right: 0;
+                 width: 100px;
+                 height: 445px;
+                 background-image: url("../../icons/easy__mask.svg");
+                 background-size: cover;
+                 background-repeat: no-repeat;
+             }
+
+             padding-right: 32px;
+             padding-left: 32px;
+             @include df-column-reverse-center-center;
+             gap: 56px;
+         }
+
+         &__lesft-boxs {
+             @include df-column-center-center;
+             gap: 32px;
+         }
+
+         &__title {
+             text-align: center;
+             width: 311px;
+             font-family: 'Space Mono';
+             font-weight: 700;
+             font-size: 32px;
+             color: $second__dark-navy;
+             line-height: 32px;
+             letter-spacing: -1.43px;
+             text-align: center;
+         }
+
+         &__texst {
+             width: 311px;
+             font-family: 'Lexend Deca';
+             font-weight: 400;
+             font-size: 15px;
+             color: #939CAA;
+             line-height: 25px;
+             letter-spacing: 0px;
+             text-align: center;
+         }
+
+         &__button {
+             @include template__button;
+         }
+
+         &__img {
+             width: 311px;
+             height: 311px;
+             border-radius: 50%;
+         }
+     }
+ }

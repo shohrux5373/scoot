@@ -1,0 +1,167 @@
+    .sign {
+        background-color: $dark__navy;
+        margin-top: 120px;
+        width: 100%;
+        padding-top: 62px;
+        padding-bottom: 102px;
+        background-image: url("../../icons/sign__background.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+
+        &__container {
+            @include df-row-center-center;
+            gap: 336px;
+        }
+
+        &__title {
+            width: 457px;
+            font-family: 'Space Mono';
+            font-weight: 700;
+            font-size: 48px;
+            color: $white;
+            line-height: 48px;
+            letter-spacing: -2.14px;
+            text-align: center;
+
+
+        }
+
+        &__min-boxs {
+            @include df-row-center-center;
+            gap: 18px;
+        }
+
+        &__icons-links {
+            transition: 200ms ease all;
+
+            &:active {
+                transition: 200ms ease all;
+                opacity: 0.7;
+            }
+
+        }
+
+
+        &__icons {
+            z-index: 3;
+            width: 182px;
+            height: 56px;
+            border-radius: 10px;
+
+        }
+    }
+
+    @media (max-width:1024px) {
+        .sign {
+            margin-top: 120px;
+            width: 100%;
+            padding-top: 62px;
+            padding-bottom: 62px;
+            background-image: url("../../icons/sign__tb-background.svg");
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            &__container {
+                @include df-column-center-center;
+                padding-left: 40px;
+                padding-right: 40px;
+                gap: 40px;
+            }
+
+            &__title {
+                width: 457px;
+                font-family: 'Space Mono';
+                font-weight: 700;
+                font-size: 48px;
+                color: $white;
+                line-height: 48px;
+                letter-spacing: -2.14px;
+                text-align: center;
+
+
+            }
+
+            &__min-boxs {
+                @include df-row-center-center;
+                gap: 13px;
+            }
+
+            &__icons-links {
+                transition: 200ms ease all;
+
+                &:active {
+                    transition: 200ms ease all;
+                    opacity: 0.7;
+                }
+
+            }
+
+
+            &__icons {
+                z-index: 3;
+                width: 130px;
+                height: 40px;
+                border-radius: 5px;
+
+            }
+        }
+
+    }
+
+    @media (max-width:767px) {
+        .sign {
+            margin-top: 120px;
+            width: 100%;
+            padding-top: 88px;
+            padding-bottom: 62px;
+            background-image: url("../../icons/sign__mb-background.svg");
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            &__container {
+                @include df-column-center-center;
+                padding-left: 32px;
+                padding-right: 32px;
+                gap: 40px;
+            }
+
+            &__title {
+                width: 311px;
+                font-family: 'Space Mono';
+                font-weight: 700;
+                font-size: 32px;
+                color: $white;
+                line-height: 32px;
+                letter-spacing: -1.43px;
+                text-align: center;
+
+            }
+
+            &__min-boxs {
+                @include df-row-center-center;
+                gap: 13px;
+            }
+
+            &__icons-links {
+                transition: 200ms ease all;
+
+                &:active {
+                    transition: 200ms ease all;
+                    opacity: 0.7;
+                }
+
+            }
+
+
+            &__icons {
+                z-index: 3;
+                width: 130px;
+                height: 40px;
+                border-radius: 5px;
+
+            }
+        }
+
+        .container {}
+
+    }

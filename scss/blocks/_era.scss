@@ -1,0 +1,214 @@
+ .era {
+     margin-top: 120px;
+     position: relative;
+
+     &::after {
+         position: absolute;
+         content: "";
+         top: 270px;
+         right: 0;
+         width: 741px;
+         height: 151px;
+         background-image: url("../../icons/era-ds-icons-vector.svg");
+         background-repeat: no-repeat;
+         background-size: cover;
+     }
+
+     &__container {
+         position: relative;
+
+         &::before {
+             position: absolute;
+             display: inline-block;
+             content: '';
+             top: 0;
+             right: -80px;
+             width: 95px;
+             height: 445px;
+             background-image: url("../../icons/easy__mask.svg");
+         }
+
+         @include df-row-between-center;
+         gap: 95px;
+     }
+
+     &__left-boxs {
+         @include df-column-center-start;
+     }
+
+     &__title {
+         text-align: start;
+         width: 445px;
+         font-family: 'Space Mono';
+         font-weight: 700;
+         font-size: 48px;
+         line-height: 48px;
+         letter-spacing: -2.14px;
+         padding-bottom: 40px;
+         color: #495567;
+     }
+
+     &__texst {
+         width: 445px;
+         font-family: 'Lexend Deca';
+         font-weight: 400;
+         font-size: 15px;
+         color: #939CAA;
+         line-height: 25px;
+         letter-spacing: 0px;
+         text-align: start;
+     }
+
+     &__img {
+         width: 445px;
+         height: 445px;
+         border-radius: 50%;
+     }
+ }
+
+ @media(max-width:1024px) {
+     .era {
+         margin-top: 144px;
+         position: relative;
+
+         &::after {
+             position: absolute;
+             content: "";
+             top: 270px;
+             right: 0;
+             width: 735px;
+             height: 151px;
+             background-image: url("../../icons/era__tb-arrow.svg");
+             background-repeat: no-repeat;
+             background-size: cover;
+         }
+
+         &__container {
+             position: relative;
+
+
+             &::before {
+                 display: inline-block;
+                 position: absolute;
+                 content: '';
+                 top: 0;
+                 right: 0;
+                 width: 95px;
+                 height: 445px;
+                 background-image: url("../../icons/easy__mask.svg");
+             }
+
+             padding-left: 40px;
+             padding-right: 40px;
+             @include df-column-reverse-between-center;
+             gap: 56px;
+         }
+
+         &__left-boxs {
+             @include df-column-center-center;
+         }
+
+         &__title {
+             text-align: center;
+             width: 457px;
+             font-family: 'Space Mono';
+             font-weight: 700;
+             font-size: 48px;
+             line-height: 48px;
+             letter-spacing: -2.14px;
+             padding-bottom: 40px;
+             color: #495567;
+         }
+
+         &__texst {
+             width: 573px;
+             font-family: 'Lexend Deca';
+             font-weight: 400;
+             font-size: 15px;
+             color: #939CAA;
+             line-height: 25px;
+             letter-spacing: 0px;
+             text-align: center;
+         }
+
+         &__img {
+             width: 445px;
+             height: 445px;
+             border-radius: 50%;
+         }
+     }
+ }
+
+
+ @media(max-width:767px) {
+     .era {
+         margin-top: 120px;
+         position: relative;
+
+         &::after {
+             position: absolute;
+             content: "";
+             top: 171px;
+             right: 0;
+             width: 349px;
+             height: 151px;
+             background-image: url("../../icons/era-vector.svg");
+
+         }
+
+         &__container {
+             position: relative;
+
+             &::before {
+                 position: absolute;
+                 display: none;
+                 content: '';
+                 top: 0;
+                 right: 0;
+                 width: 95px;
+                 height: 445px;
+                 background-image: url("../../icons/easy__mask.svg");
+             }
+
+             padding-left: 32px;
+             padding-right: 32px;
+             @include df-column-reverse-between-center;
+             gap: 56px;
+         }
+
+         &__left-boxs {}
+
+         &__title {
+             width: 311px;
+             font-family: 'Space Mono';
+             font-weight: 700;
+             font-size: 32px;
+             color: #495567;
+             line-height: 32px;
+             letter-spacing: -1.43px;
+             text-align: center;
+             padding-bottom: 32px;
+
+
+         }
+
+         &__texst {
+             width: 311px;
+             font-family: 'Lexend Deca';
+             font-weight: 400;
+             font-size: 15px;
+             color: #939CAA;
+             line-height: 25px;
+             letter-spacing: 0px;
+             text-align: center;
+
+
+         }
+
+         &__img {
+             width: 311px;
+             height: 311px;
+             border-radius: 50%;
+         }
+     }
+ }

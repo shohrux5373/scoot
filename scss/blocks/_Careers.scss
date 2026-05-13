@@ -1,0 +1,100 @@
+    .Careers {
+        margin-top: 98px;
+        width: 100%;
+        padding-top: 72px;
+        padding-bottom: 72px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-image: url('../../images/carers-ds-img.png');
+
+
+        &__container {
+            padding-top: 72px;
+            padding-bottom: 72px;
+            @include df-row-start-center;
+        }
+
+        &__title {
+            padding-left: 37px;
+            padding-left: 0;
+            color: white;
+            width: 226px;
+            font-family: 'Space Mono';
+            font-weight: 700;
+            font-size: 40px;
+            line-height: 40px;
+            letter-spacing: -1.79px;
+            text-align: center;
+
+        }
+    }
+
+    @media(max-width:1024px) {
+        .Careers {
+            margin-top: 98px;
+            width: 100%;
+            padding-top: 72px;
+            padding-bottom: 72px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-image: url('../../images/carers-tb-img.png');
+
+
+            &__container {
+                padding-left: 40px;
+                padding-right: 40px;
+                padding-top: 72px;
+                padding-bottom: 72px;
+                @include df-row-start-center;
+            }
+
+            &__title {
+                padding-left: 37px;
+                padding-left: 0;
+                color: white;
+                width: 226px;
+                font-family: 'Space Mono';
+                font-weight: 700;
+                font-size: 40px;
+                line-height: 40px;
+                letter-spacing: -1.79px;
+                text-align: center;
+
+            }
+        }
+
+        .container {}
+
+    }
+
+    @media(max-width:767px) {
+        .Careers {
+            margin-top: 64px;
+            width: 100%;
+            padding-top: 6px;
+            padding-bottom: 60px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-image: url('../../images/carres-mb.png');
+
+            &__container {
+                padding-left: 32px;
+                padding-right: 32px;
+                padding-top: 60px;
+                padding-bottom: 60px;
+                @include df-row-center-center;
+            }
+
+            &__title {
+                width: 311px;
+                font-family: 'Space Mono';
+                font-weight: 700;
+                font-size: 40px;
+                color: $white;
+                line-height: 40px;
+                letter-spacing: -1.79px;
+                text-align: center;
+
+            }
+        }
+    }

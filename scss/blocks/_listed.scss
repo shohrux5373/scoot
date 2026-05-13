@@ -1,0 +1,177 @@
+  .listed {
+      margin-top: 120px;
+
+      &__container {
+          @include df-row-between-center;
+          gap: 30px;
+      }
+
+      &__title {
+          width: 351px;
+          font-family: 'Space Mono';
+          font-weight: 700;
+          font-size: 48px;
+          color: #495567;
+          line-height: 48px;
+          letter-spacing: -2.14px;
+          text-align: center;
+
+      }
+
+      &__texst {
+          width: 445px;
+          font-family: 'Lexend Deca';
+          font-weight: 400;
+          font-size: 15px;
+          color: #939CAA;
+          line-height: 25px;
+          letter-spacing: 0px;
+          text-align: start;
+
+      }
+
+      &__buttton {
+          width: 180px;
+          height: 53px;
+          padding: 15px 45px;
+          background-color: $yellow;
+          color: $white;
+          font-family: "Space Mono";
+          font-weight: bold;
+          font-size: 15px;
+          line-height: 25px;
+          border: 1px solid $yellow;
+          letter-spacing: 0px;
+          cursor: pointer;
+          @include df-row-center-center;
+          transition: 100ms ease all;
+
+          &:active {
+              transition: 100ms ease all;
+              color: $yellow;
+              background-color: inherit;
+          }
+      }
+  }
+
+  @media(max-width:1024px) {
+      .listed {
+          margin-top: 64px;
+
+          &__container {
+              padding-left: 40px;
+              padding-right: 40px;
+              @include df-column-between-center;
+              gap: 40px;
+          }
+
+          &__title {
+              width: 457px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 48px;
+              color: #495567;
+              line-height: 48px;
+              letter-spacing: -2.14px;
+              text-align: center;
+
+          }
+
+          &__texst {
+              width: 573px;
+              font-family: 'Lexend Deca';
+              font-weight: 400;
+              font-size: 15px;
+              color: #939CAA;
+              line-height: 25px;
+              letter-spacing: 0px;
+              text-align: center;
+
+          }
+
+          &__buttton {
+              width: 180px;
+              height: 53px;
+              padding: 15px 45px;
+              background-color: $yellow;
+              color: $white;
+              font-family: "Space Mono";
+              font-weight: bold;
+              font-size: 15px;
+              line-height: 25px;
+              border: 1px solid $yellow;
+              letter-spacing: 0px;
+              cursor: pointer;
+              @include df-row-center-center;
+              transition: 100ms ease all;
+
+              &:active {
+                  transition: 100ms ease all;
+                  color: $yellow;
+                  background-color: inherit;
+              }
+          }
+      }
+
+  }
+
+  @media(max-width:767px) {
+      .listed {
+          margin-top: 72px;
+
+          &__container {
+              padding-left: 32px;
+              padding-right: 32px;
+              @include df-column-between-center;
+              gap: 32px;
+          }
+
+          &__title {
+              width: 311px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 32px;
+              color: #495567;
+              line-height: 32px;
+              letter-spacing: -1.43px;
+              text-align: center;
+
+          }
+
+          &__texst {
+              width: 311px;
+              font-family: 'Lexend Deca';
+              font-weight: 400;
+              font-size: 15px;
+              color: #939CAA;
+              line-height: 25px;
+              letter-spacing: 0px;
+              text-align: center;
+
+          }
+
+          &__buttton {
+              width: 180px;
+              height: 53px;
+              padding: 15px 45px;
+              background-color: $yellow;
+              color: $white;
+              font-family: "Space Mono";
+              font-weight: bold;
+              font-size: 15px;
+              line-height: 25px;
+              border: 1px solid $yellow;
+              letter-spacing: 0px;
+              cursor: pointer;
+              @include df-row-center-center;
+              transition: 100ms ease all;
+
+              &:active {
+                  transition: 100ms ease all;
+                  color: $yellow;
+                  background-color: inherit;
+              }
+          }
+      }
+
+  }

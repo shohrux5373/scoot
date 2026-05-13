@@ -1,0 +1,334 @@
+  .faq {
+      margin-top: 120px;
+
+
+      &__container {
+          @include df-column-between-center;
+          gap: 64px;
+      }
+
+      &__top-boxs {}
+
+      &__top-title {
+          width: 540px;
+          font-family: 'Space Mono';
+          font-weight: 700;
+          font-size: 32px;
+          color: #495567;
+          line-height: 32px;
+          letter-spacing: -1.43px;
+          text-align: center;
+
+      }
+
+      &__bottom-box {
+          width: 100%;
+          @include df-row-between-center;
+          gap: 30px;
+      }
+
+      &__bottom-title {
+          width: 350px;
+          font-family: 'Space Mono';
+          font-weight: 700;
+          font-size: 24px;
+          color: #495567;
+          line-height: 28px;
+          letter-spacing: -1.07px;
+          text-align: center;
+
+      }
+
+      &__accaradion-box {
+          margin-bottom: 120px;
+          width: 730px;
+          height: 191px;
+          @include df-column-between-center;
+          gap: 16px;
+      }
+
+      &__accaradion-boxes {
+          padding: 32px 40px 32px 32px;
+          background-color: $snow;
+          @include df-column-center-center;
+          gap: 0;
+      }
+
+      &__accaradion-boxes.dropdown {
+          gap: 24px;
+      }
+
+      &__accaradion-top-box {
+          gap: 350px;
+          @include df-row-between-center;
+      }
+
+      &__accaradion-title {
+          width: 219px;
+          font-family: 'Space Mono';
+          font-weight: 700;
+          font-size: 18px;
+          color: #495567;
+          line-height: 24px;
+          letter-spacing: -0.8px;
+
+      }
+
+      &__accaradion-icons {
+          width: 18px;
+          height: 12px;
+          transition: 350ms ease all;
+      }
+
+      &__accaradion-icons.dropdown {
+          width: 18px;
+          height: 12px;
+          transition: 350ms ease all;
+          transform: rotate(180deg);
+      }
+
+      &__accaradion-texst {
+          overflow: hidden;
+          width: 100%;
+          text-align: start;
+          font-family: "Lexend Deca";
+          font-weight: 400;
+          font-size: 15px;
+          line-height: 0px;
+          letter-spacing: 0px;
+          color: $dark__navy;
+          transition: 350ms ease all;
+      }
+
+      &__accaradion-texst.dropdown {
+          overflow: visible;
+          transition: 350ms ease all;
+          line-height: 25px;
+      }
+  }
+
+  @media (max-width:1024px) {
+      .faq {
+          margin-top: 120px;
+
+
+          &__container {
+              padding-left: 40px;
+              padding-right: 40px;
+              @include df-column-between-center;
+              gap: 64px;
+          }
+
+          &__top-boxs {}
+
+          &__top-title {
+              width: 457px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 32px;
+              color: #495567;
+              line-height: 32px;
+              letter-spacing: -1.43px;
+              text-align: center;
+
+          }
+
+          &__bottom-box {
+              width: 100%;
+              @include df-column-between-center;
+              gap: 32px;
+          }
+
+          &__bottom-title {
+              width: 350px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 24px;
+              color: #495567;
+              line-height: 28px;
+              letter-spacing: -1.07px;
+              text-align: center;
+
+          }
+
+          &__accaradion-box {
+              margin-bottom: 100px;
+              width: 698px;
+              height: 191px;
+              @include df-column-between-center;
+              gap: 16px;
+          }
+
+          &__accaradion-boxes {
+              padding: 32px 40px 32px 32px;
+              background-color: $snow;
+              @include df-column-center-center;
+              gap: 0;
+          }
+
+          &__accaradion-boxes.dropdown {
+              gap: 24px;
+          }
+
+          &__accaradion-top-box {
+              gap: 350px;
+              @include df-row-between-center;
+          }
+
+          &__accaradion-title {
+              width: 219px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 18px;
+              color: #495567;
+              line-height: 24px;
+              letter-spacing: -0.8px;
+
+          }
+
+          &__accaradion-icons {
+              width: 18px;
+              height: 12px;
+              transition: 350ms ease all;
+          }
+
+          &__accaradion-icons.dropdown {
+              width: 18px;
+              height: 12px;
+              transition: 350ms ease all;
+              transform: rotate(180deg);
+          }
+
+          &__accaradion-texst {
+              overflow: hidden;
+              width: 100%;
+              text-align: start;
+              font-family: "Lexend Deca";
+              font-weight: 400;
+              font-size: 15px;
+              line-height: 0px;
+              letter-spacing: 0px;
+              color: $dark__navy;
+              transition: 350ms ease all;
+          }
+
+          &__accaradion-texst.dropdown {
+              overflow: visible;
+              transition: 350ms ease all;
+              line-height: 25px;
+          }
+      }
+  }
+
+  @media (max-width:767px) {
+      .faq {
+          margin-top: 48px;
+
+          &__container {
+              padding-left: 32px;
+              padding-right: 32px;
+              @include df-column-between-center;
+              gap: 48px;
+          }
+
+          &__top-boxs {}
+
+          &__top-title {
+              width: 311px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 32px;
+              color: #495567;
+              line-height: 32px;
+              letter-spacing: -1.43px;
+              text-align: center;
+
+          }
+
+          &__bottom-box {
+
+              width: 100%;
+              @include df-column-between-center;
+              gap: 32px;
+          }
+
+          &__bottom-title {
+              width: 311px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 24px;
+              color: #495567;
+              line-height: 28px;
+              letter-spacing: -1.07px;
+              text-align: center;
+
+          }
+
+          &__accaradion-box {
+              margin-bottom: 50px;
+              width: 311px;
+              height: 311px;
+              @include df-column-between-center;
+              gap: 16px;
+          }
+
+          &__accaradion-boxes {
+              padding: 32px 32px 32px 32px;
+              background-color: $snow;
+              @include df-column-center-center;
+              gap: 0;
+          }
+
+          &__accaradion-boxes.dropdown {
+              gap: 32px;
+          }
+
+          &__accaradion-top-box {
+              gap: 16px;
+              @include df-row-between-center;
+          }
+
+          &__accaradion-title {
+              width: 219px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 18px;
+              color: #495567;
+              line-height: 24px;
+              letter-spacing: -0.8px;
+
+          }
+
+          &__accaradion-icons {
+              width: 18px;
+              height: 12px;
+              transition: 350ms ease all;
+          }
+
+          &__accaradion-icons.dropdown {
+              width: 18px;
+              height: 12px;
+              transition: 350ms ease all;
+              transform: rotate(180deg);
+          }
+
+          &__accaradion-texst {
+              overflow: hidden;
+              width: 100%;
+              text-align: start;
+              font-family: "Lexend Deca";
+              font-weight: 400;
+              font-size: 15px;
+              line-height: 0px;
+              letter-spacing: 0px;
+              color: $dark__navy;
+              transition: 350ms ease all;
+          }
+
+          &__accaradion-texst.dropdown {
+              overflow: visible;
+              transition: 350ms ease all;
+              line-height: 25px;
+          }
+      }
+  }

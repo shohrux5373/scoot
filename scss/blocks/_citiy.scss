@@ -1,0 +1,249 @@
+  .city {
+      margin-top: 120px;
+      padding-bottom: 80px;
+      position: relative;
+      &::after {
+          position: absolute;
+          content: '';
+          display: inline-block;
+          top: 81px;
+          left: 0;
+          width: 400px;
+          height: 151px;
+          background-image: url("../../icons/city-ds-vc.svg");
+          background-repeat: no-repeat;
+          background-size: cover;
+      }
+
+      &__container {
+          position: relative;
+          &::before {
+              position: absolute;
+              content: '';
+              display: inline-block;
+              top: 8px;
+              left: -70;
+              width: 100px;
+              height: 445px;
+              background-image: url("../../icons/citiy-mask-tb.svg");
+              background-size: cover;
+              background-repeat: no-repeat;
+          }
+
+          @include df-row-center-center;
+          gap: 220px;
+      }
+
+      &__title {
+          width: 445px;
+          font-family: 'Space Mono';
+          font-weight: 700;
+          font-size: 48px;
+          color: #495567;
+          line-height: 48px;
+          letter-spacing: -2.14px;
+
+
+      }
+
+      &__texts {
+          width: 445px;
+          font-family: 'Lexend Deca';
+          font-weight: 400;
+          font-size: 15px;
+          color: #939CAA;
+          line-height: 25px;
+          letter-spacing: 0px;
+
+
+
+      }
+
+      &__button {
+          @include template__button;
+      }
+  }
+
+  .citiy {
+      &__img {
+          width: 445px;
+          height: 445px;
+          border-radius: 50%;
+      }
+
+      &__right-boxs {
+          @include df-column-center-start;
+          gap: 32px;
+      }
+  }
+
+  @media (max-width:1024px) {
+      .city {
+          margin-top: 120px;
+          padding-bottom: 80px;
+          position: relative;
+
+          &::after {
+              position: absolute;
+              content: '';
+              display: inline-block;
+              top: 81px;
+              left: 0;
+              width: 350px;
+              height: 151px;
+              background-image: url("../../icons/city-vc-tb.svg");
+              background-repeat: no-repeat;
+              background-size: cover;
+          }
+
+          &__container {
+              position: relative;
+
+              &::before {
+                  position: absolute;
+                  content: '';
+                  display: inline-block;
+                  top: 8px;
+                  left: 0;
+                  width: 100px;
+                  height: 445px;
+                  background-image: url("../../icons/citiy-mask-tb.svg");
+                  background-size: cover;
+                  background-repeat: no-repeat;
+              }
+
+              padding-right: 40px;
+              padding-left: 40px;
+              @include df-column-center-center;
+              gap: 56px;
+          }
+
+          &__title {
+              width: 457px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 48px;
+              color: #495567;
+              line-height: 48px;
+              letter-spacing: -2.14px;
+              text-align: center;
+
+          }
+
+          &__texts {
+              width: 573px;
+              font-family: 'Lexend Deca';
+              font-weight: 400;
+              font-size: 15px;
+              color: #939CAA;
+              line-height: 25px;
+              letter-spacing: 0px;
+              text-align: center;
+
+
+          }
+
+          &__button {
+              @include template__button;
+          }
+      }
+
+      .citiy {
+          &__img {
+              width: 445px;
+              height: 445px;
+              border-radius: 50%;
+          }
+
+          &__right-boxs {
+              @include df-column-center-center;
+              gap: 32px;
+          }
+      }
+
+  }
+
+  @media (max-width:767px) {
+      .city {
+          margin-top: 120px;
+          padding-bottom: 80px;
+          position: relative;
+
+          &::after {
+              position: absolute;
+              content: '';
+              display: inline-block;
+              top: 81px;
+              left: 0;
+              width: 267px;
+              height: 151px;
+              background-image: url("../../icons/citiy-vctor.svg");
+              background-repeat: no-repeat;
+              background-size: cover;
+          }
+
+          &__container {
+              position: relative;
+
+              &::before {
+                  position: absolute;
+                  content: '';
+                  display: none;
+                  top: 8px;
+                  left: 0;
+                  width: 100px;
+                  height: 445px;
+                  background-image: url("../../icons/citiy-mask-tb.svg");
+                  background-size: cover;
+                  background-repeat: no-repeat;
+              }
+
+              padding-right: 32px;
+              padding-left: 32px;
+              @include df-column-center-center;
+              gap: 56px;
+          }
+
+          &__title {
+              width: 311px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 32px;
+              color: #495567;
+              line-height: 32px;
+              letter-spacing: -1.43px;
+              text-align: center;
+          }
+
+          &__texts {
+              width: 311px;
+              font-family: 'Lexend Deca';
+              font-weight: 400;
+              font-size: 15px;
+              color: #939CAA;
+              line-height: 25px;
+              letter-spacing: 0px;
+              text-align: center;
+
+          }
+
+          &__button {
+              @include template__button;
+          }
+      }
+
+      .citiy {
+
+          &__img {
+              width: 311px;
+              height: 311px;
+              border-radius: 50%;
+          }
+
+          &__right-boxs {
+              @include df-column-center-center;
+              gap: 32px;
+          }
+      }
+
+  }

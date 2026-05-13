@@ -1,0 +1,433 @@
+   .categoriy {
+       width: 100%;
+       padding-top: 160px;
+       padding-bottom: 80px;
+       z-index: 2;
+       position: relative;
+
+       &::after {
+           z-index: -1;
+           position: absolute;
+           content: "";
+           display: inline-block;
+           top: 220px;
+           left: 0;
+           width: 990px;
+           height: 15px;
+           background-image: url("../../icons/ds-path-icons.svg");
+           background-repeat: no-repeat;
+           background-size: cover;
+       }
+
+       &__container {
+           padding-top: 20px;
+           @include df-row-between-start;
+           gap: 0px;
+
+       }
+
+       &__boxs {
+           padding-top: 0;
+           @include df-column-center-start;
+           gap: 40px;
+       }
+
+       &__imgs {
+           object-fit: cover;
+           width: 96px;
+           height: 96px;
+       }
+
+       &__mini-boxs {
+           @include df-column-center-start;
+           gap: 27px;
+       }
+
+       &__title {
+           text-align: start;
+           width: 350px;
+           font-family: 'Space Mono';
+           font-weight: 700;
+           font-size: 24px;
+           color: $dark__navy;
+           line-height: 28px;
+           letter-spacing: -1.07px;
+
+
+
+       }
+
+       &__test {
+           text-align: start;
+           font-family: 'Lexend Deca';
+           font-weight: 400;
+           font-size: 15px;
+           color: #939CAA;
+           line-height: 25px;
+           letter-spacing: 0px;
+
+
+       }
+   }
+
+   @media (max-width:1024px) {
+       .categoriy {
+           width: 100%;
+           padding-top: 122px;
+           padding-bottom: 80px;
+           z-index: 2;
+           position: relative;
+
+           &::after {
+               z-index: -1;
+               position: absolute;
+               content: '';
+               display: inline-block;
+               top: 0;
+               left: 270px;
+               width: 15px;
+               height: 512px;
+               background-image: url("../../icons/categoriy-path-img-tb.svg");
+               background-repeat: no-repeat;
+               background-size: cover;
+
+           }
+
+           &__container {
+               padding-left: 40px;
+               padding-right: 40px;
+               @include df-column-center-center;
+               gap: 40px;
+
+           }
+
+           &__boxs {
+               padding-top: 0;
+               @include df-row-around-start;
+               gap: 70px;
+           }
+
+           &__imgs {
+               object-fit: cover;
+               width: 56px;
+               height: 56px;
+           }
+
+           &__mini-boxs {
+               @include df-column-center-start;
+               gap: 17px;
+           }
+
+           &__title {
+               width: 398px;
+               font-family: 'Space Mono';
+               font-weight: 700;
+               font-size: 24px;
+               color: $dark__navy;
+               line-height: 28px;
+               letter-spacing: -1.07px;
+
+
+           }
+
+           &__test {
+               width: 398px;
+               font-family: 'Lexend Deca';
+               font-weight: 400;
+               font-size: 15px;
+               color: #939CAA;
+               line-height: 25px;
+               letter-spacing: 0px;
+
+
+           }
+       }
+   }
+
+   @media (max-width:920px) {
+       .categoriy {
+           z-index: 2;
+           padding-top: 122px;
+           position: relative;
+
+           &::after {
+               z-index: -1;
+               position: absolute;
+               content: "";
+               display: inline-block;
+               top: 0;
+               left: 220px;
+               width: 15px;
+               height: 512px;
+               background-image: url("../../icons/ds-path-icons.svg");
+               background-repeat: no-repeat;
+               background-size: cover;
+
+           }
+
+           &__container {
+               padding-left: 40px;
+               padding-right: 40px;
+               @include df-column-center-center;
+               gap: 40px;
+
+           }
+
+           &__boxs {
+               padding-top: 0;
+               @include df-row-around-start;
+               gap: 70px;
+           }
+
+           &__imgs {
+               object-fit: cover;
+               width: 56px;
+               height: 56px;
+           }
+
+           &__mini-boxs {
+               @include df-column-center-start;
+               gap: 17px;
+           }
+
+           &__title {
+               width: 398px;
+               font-family: 'Space Mono';
+               font-weight: 700;
+               font-size: 24px;
+               color: $dark__navy;
+               line-height: 28px;
+               letter-spacing: -1.07px;
+
+
+           }
+
+           &__test {
+               width: 398px;
+               font-family: 'Lexend Deca';
+               font-weight: 400;
+               font-size: 15px;
+               color: #939CAA;
+               line-height: 25px;
+               letter-spacing: 0px;
+
+
+           }
+       }
+   }
+
+   @media (max-width:820px) {
+       .categoriy {
+           z-index: 2;
+           padding-top: 122px;
+           position: relative;
+
+           &::after {
+               z-index: -1;
+               position: absolute;
+               content: "";
+               display: inline-block;
+               top: 0;
+               left: 170px;
+               width: 15px;
+               height: 512px;
+               background-image: url("../../icons/ds-path-icons.svg");
+               background-repeat: no-repeat;
+               background-size: cover;
+
+           }
+
+           &__container {
+               padding-left: 40px;
+               padding-right: 40px;
+               @include df-column-center-center;
+               gap: 40px;
+
+           }
+
+           &__boxs {
+               padding-top: 0;
+               @include df-row-around-start;
+               gap: 70px;
+           }
+
+           &__imgs {
+               object-fit: cover;
+               width: 56px;
+               height: 56px;
+           }
+
+           &__mini-boxs {
+               @include df-column-center-start;
+               gap: 17px;
+           }
+
+           &__title {
+               width: 398px;
+               font-family: 'Space Mono';
+               font-weight: 700;
+               font-size: 24px;
+               color: $dark__navy;
+               line-height: 28px;
+               letter-spacing: -1.07px;
+
+
+           }
+
+           &__test {
+               width: 398px;
+               font-family: 'Lexend Deca';
+               font-weight: 400;
+               font-size: 15px;
+               color: #939CAA;
+               line-height: 25px;
+               letter-spacing: 0px;
+
+
+           }
+       }
+   }
+
+   @media (max-width:770px) {
+       .categoriy {
+           z-index: 2;
+           padding-top: 122px;
+           position: relative;
+
+           &::after {
+               z-index: -1;
+               position: absolute;
+               content: "";
+               display: inline-block;
+               top: 0;
+               left: 145px;
+               width: 15px;
+               height: 512px;
+               background-image: url("../../icons/ds-path-icons.svg");
+               background-repeat: no-repeat;
+               background-size: cover;
+
+           }
+
+           &__container {
+               padding-left: 40px;
+               padding-right: 40px;
+               @include df-column-center-center;
+               gap: 40px;
+
+           }
+
+           &__boxs {
+               padding-top: 0;
+               @include df-row-around-start;
+               gap: 70px;
+           }
+
+           &__imgs {
+               object-fit: cover;
+               width: 56px;
+               height: 56px;
+           }
+
+           &__mini-boxs {
+               @include df-column-center-start;
+               gap: 17px;
+           }
+
+           &__title {
+               width: 398px;
+               font-family: 'Space Mono';
+               font-weight: 700;
+               font-size: 24px;
+               color: $dark__navy;
+               line-height: 28px;
+               letter-spacing: -1.07px;
+
+
+           }
+
+           &__test {
+               width: 398px;
+               font-family: 'Lexend Deca';
+               font-weight: 400;
+               font-size: 15px;
+               color: #939CAA;
+               line-height: 25px;
+               letter-spacing: 0px;
+
+
+           }
+       }
+   }
+
+   @media (max-width:767px) {
+       .categoriy {
+           width: 100%;
+           padding-top: 120px;
+           padding-bottom: 80px;
+           z-index: 2;
+           position: relative;
+
+           &::after {
+               z-index: -1;
+               position: absolute;
+               content: '';
+               display: none;
+               top: 0;
+               left: 60px;
+               width: 15px;
+               height: 512px;
+               background-image: url("../../icons/categoriy-path-img-tb.svg");
+               background-repeat: no-repeat;
+               background-size: cover;
+           }
+
+           &__container {
+               padding-left: 32px;
+               padding-right: 32px;
+               @include df-column-center-center;
+               gap: 48px;
+
+           }
+
+           &__boxs {
+               padding-top: 48px;
+               @include df-column-center-center;
+               gap: 24px;
+           }
+
+           &__imgs {
+               object-fit: cover;
+               width: 56px;
+               height: 56px;
+           }
+
+           &__mini-boxs {
+               @include df-column-center-center;
+               gap: 24px;
+           }
+
+           &__title {
+               text-align: center;
+               width: 311px;
+               font-family: 'Space Mono';
+               font-weight: 700;
+               font-size: 20px;
+               color: $dark__navy;
+               line-height: 28px;
+               letter-spacing: -0.89px;
+               text-align: center;
+
+           }
+
+           &__test {
+               text-align: center;
+               width: 311;
+               height: 100;
+               top: 966px;
+               left: 32px;
+               color: #939CAA;
+
+           }
+       }
+   }

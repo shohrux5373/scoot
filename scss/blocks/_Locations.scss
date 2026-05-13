@@ -1,0 +1,96 @@
+  .Locations {
+      background-image: url("../../images/carers-ds-img.png");
+      margin-top: 64px;
+      width: 100%;
+      padding-top: 72px;
+      padding-bottom: 72px;
+      background-repeat: no-repeat;
+      background-size: cover;
+
+      &__container {
+          padding-top: 72px;
+          padding-bottom: 72px;
+          @include df-row-start-center;
+      }
+  }
+  .location {
+
+      &__texst {
+          color: white;
+          width: 289px;
+          font-family: 'Space Mono';
+          font-weight: 700;
+          font-size: 40px;
+          line-height: 40px;
+          letter-spacing: -1.79px;
+          text-align: center;
+      }
+  }
+
+  @media(max-width:1024px) {
+      .Locations {
+          background-image: url("../../images/carers-tb-img.png");
+          margin-top: 98px;
+          width: 100%;
+          background-repeat: no-repeat;
+          background-size: cover;
+
+          &__container {
+              padding-left: 40px;
+              padding-right: 40px;
+              @include df-row-start-center;
+          }
+      }
+
+      .container {}
+
+      .location {
+
+          &__texst {
+              color: white;
+              width: 289px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 40px;
+              line-height: 40px;
+              letter-spacing: -1.79px;
+              text-align: center;
+          }
+      }
+  }
+
+  @media(max-width:767px) {
+      .Locations {
+          background-image: url("../../images/carres-mb.png");
+          margin-top: 64px;
+          width: 100%;
+          padding-top: 62px;
+          padding-bottom: 62px;
+          background-repeat: no-repeat;
+          background-size: cover;
+
+          &__container {
+              padding-left: 32px;
+              padding-right: 32px;
+              padding-top: 60px;
+              padding-bottom: 60px;
+              @include df-row-center-center;
+          }
+      }
+
+      .container {}
+
+      .location {
+
+          &__texst {
+              color: white;
+              width: 311px;
+              font-family: 'Space Mono';
+              font-weight: 700;
+              font-size: 40px;
+              line-height: 40px;
+              letter-spacing: -1.79px;
+              text-align: center;
+          }
+      }
+  }
